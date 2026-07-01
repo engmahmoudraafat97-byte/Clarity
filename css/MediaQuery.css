@@ -2,7 +2,7 @@
 /* لا يحتاج Media Query */
 
 /* sm */
-@media (min-width: 576px) {
+@media (min-width: 500px) {
 
     /* start section 1  */
      .section1-btnHoversecondary{
