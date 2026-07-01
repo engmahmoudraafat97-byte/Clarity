@@ -1,0 +1,123 @@
+/* xs (أقل من 576px) */
+/* لا يحتاج Media Query */
+
+/* sm */
+@media (min-width: 576px) {
+
+    /* start section 1  */
+     .section1-btnHoversecondary{
+    border: 2px solid rgb(221, 213, 213);
+
+   }
+    /* end section 1  */
+        /* start section 6 */
+
+.w-33{
+    width: 100%;
+}
+.w-66{
+    width: 100%;
+}
+.rounded-customLeft{
+ border-start-start-radius: 16px;
+ border-start-end-radius: 16px;
+}
+.rounded-customRight{
+ border-end-end-radius: 16px;
+    border-end-start-radius: 16px;
+}
+        /* end section 6 */
+
+}
+
+/* md */
+@media (min-width: 768px) {
+
+}
+
+/* lg */
+@media (min-width: 992px) {
+
+  /* start section 1 */
+
+   .section1-btnHover{
+        transition: transform .3s ease, box-shadow .3s ease;
+   }
+   .section1-btnHover:hover{
+        transform: translateY(-3px);
+        box-shadow: 0 8px 16px var(--primary);
+   }
+   .section1-btnHoversecondary{
+    border: 2px solid rgb(221, 213, 213);
+     transition: all .3s ease;
+   }
+   .section1-btnHoversecondary:hover{
+    border: 2px solid  var(--primary);
+    color: var(--primary);
+       
+        
+   }
+
+
+  /* end section 1 */
+
+
+
+    /* start section 2 */
+    
+  .section2-cardHover{
+    /* box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); */
+         border: 1px solid #f3f4f6;
+
+    transition: transform .5s ease, box-shadow .5s ease;
+}
+
+.section2-cardHover:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px -12px rgba(233, 88, 12, 0.15);
+}
+   .section2-cardHover:hover .section2-cardIconScale{
+        transform: scale(1.1);
+        /* display: inline-block; */
+   }
+   .section2-cardHover:hover .section2-cardIcontrans i{
+        transform:translateX(5px);
+        /* display: inline-block; */
+   }
+.section2-cardIconScale{
+    transition: transform .3s ease;
+}
+.section2-cardIcontrans i{
+    transition: transform .3s ease;
+
+}
+    /* end section 2 */
+        /* start section 6 */
+
+.w-33{
+    width: 33.333%;
+}
+.w-66{
+    width: 66.666%;
+}
+.rounded-customLeft{
+ border-start-start-radius: 16px;
+ border-end-start-radius: 16px;
+}
+.rounded-customRight{
+ border-start-end-radius: 16px;
+    border-end-end-radius: 16px;
+}
+        /* end section 6 */
+
+}
+
+/* xl */
+@media (min-width: 1200px) {
+
+}
+
+/* xxl */
+@media (min-width: 1400px) {
+
+}

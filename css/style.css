@@ -1,0 +1,517 @@
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/Inter-Regular.woff2") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/Inter-Medium.woff2") format("truetype");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/Inter-Bold.woff2") format("truetype");
+    font-weight: 700;
+}
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/Inter-Black.woff2") format("woff2");
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* eidet  container  */
+@media (min-width: 576px){
+    .container{
+        max-width: 640px;
+    }
+}
+
+@media (min-width: 768px){
+    .container{
+        max-width: 768px;
+    }
+}
+
+@media (min-width: 992px){
+    .container{
+        max-width: 1024px!important;
+    }
+}
+
+@media (min-width: 1200px){
+    .container{
+           max-width: 1280px!important;
+    }
+}
+
+@media (min-width: 1400px){
+    .container{
+          max-width: 1280px!important;
+    }
+}
+/* eidet  container  */
+
+:root{
+    
+     --primary: #E9580C;
+    --secondary: #C3410C;
+    --third    :  #7C2D12 ;
+
+    --fourth :   #FFF8EF    ;
+    --fifth :     #FCFCFC       ;
+    --gray :  #4B5563;
+    --icon :   #dfbea8;
+}
+
+.gradient-text{
+    background: linear-gradient(to right, var(--third) , var(--primary), var(--secondary)); /* primary → secondary */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.color-main-icon{
+    
+    background-color: var(--icon);
+}
+.color-Paragraph-text{
+    color: var(--gray);
+}
+.color-head-text{
+      color: var( --third);
+}
+.color-primary-text{
+      color: var( --Secondary);
+
+}
+.color-primary-text1{
+      background: linear-gradient(to right, var(--primary) , var(--secondary));
+          -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+}
+.color-secondary-text{
+      color: var( --secondary);
+}
+.color-main-text{
+    background: linear-gradient(
+        to right,      
+        var(--primary),
+        var(--secondary)
+    );
+-webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    display: inline-block;
+}
+.color-main-bg{
+    background: linear-gradient(
+        to right,
+        var(--primary),
+        var(--secondary)
+    );
+}
+.color-main-section{
+    background: linear-gradient(
+        to right,
+        var(--fourth),
+        var(--fifth)
+    );
+}
+body{
+
+    font-family: "Inter", sans-serif;
+}
+.fs-14{
+    font-size: 14px;
+}
+.fs-18{
+    font-size: 18px;
+}
+.fs-48{
+    font-size: 48px;
+    font-weight: 900;
+   
+}
+.fs-12{
+    font-size: 12px;
+}
+*{
+    margin: 0;
+    padding: 0;
+   
+}
+
+/* start nav bar */
+ .navBtn1-custom{
+    color: #495057b7;     
+    font-weight: 700;
+    font-size: 16px;
+    padding: 8px 28px ;
+    margin-right: 16px;
+ }
+ .navBtn2-custom{
+    color: white;   
+    padding: 12px 32px ;
+    border: none;
+    font-weight: 500; 
+    font-size: 16px;
+
+    
+ }
+/* end nav bar */
+
+/* start Transforming Digital Experiences   section 1 */
+
+ .section-custom{
+    padding: 96px 0 64px 0;
+ }
+ .section1-imgCustom{
+     height: clamp(250px , 50vw, 550px );
+     width: 100%;
+     aspect-ratio: 1/1 ;
+     object-fit: cover;
+      
+      z-index: 2;
+ }
+.index-icon{
+    z-index: 5;
+}
+
+
+
+ .bg-imgcustom{
+    /* height: clamp(250px , 50vw, 550px );  */
+   
+    /* width: : clamp(250px , 50vw, 550px );  */
+  
+    z-index: 1;
+ }
+.trasform-cuatom{
+    
+    background-color: #F8DACA;
+    transform: rotate(3deg);
+    transform-origin: center;
+    z-index:1;
+    inset: 0;
+   
+    
+}
+
+
+
+
+
+
+
+
+
+/* end Transforming Digital Experiences  section 1*/
+
+/*  start Our Services section 2 */
+
+ .section2-cardHover{
+    /* box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); */
+         border: 1px solid #f3f4f6;
+
+    transition: transform .5s ease, box-shadow .5s ease;
+}
+.section2-cardIconScale{
+    transition: transform .3s ease;
+}
+.section2-cardIcontrans i{
+    transition: transform .3s ease;
+
+}
+ 
+.bg-cardcustom1{
+    background: linear-gradient( 135deg , #ECF4FE , #DBEAFE);
+}
+.bg-cardIconcustom1{
+    background: #2B7FFF;
+}
+.text-cardListcustom1{
+    color: #2B7FFF;
+}
+
+.bg-cardcustom2{
+    background: linear-gradient( 135deg , #F9FAFB , #F4F5F7);
+}
+.bg-cardIconcustom2{
+    background: black;
+}
+.text-cardListcustom2{
+    color: black;
+}
+
+
+
+
+.bg-cardcustom3{
+    background: linear-gradient(  135deg , #F0FDF4 , #DCFCE8);
+}
+.bg-cardIconcustom3{
+    background: #00C950;
+}
+.text-cardListcustom3{
+    color: #00C950;
+}
+
+
+.bg-cardcustom4{
+    background: linear-gradient(  135deg , #FFF7EC , #FFEDD5);
+}
+.bg-cardIconcustom4{
+    background: #FF6900;
+}
+.text-cardListcustom4{
+    color: #FF6900;
+}
+
+
+.bg-cardcustom5{
+    background: linear-gradient(  135deg , #ECFEFF , #CFFAFE);
+}
+.bg-cardIconcustom5{
+    background: #00B8DB;
+}
+.text-cardListcustom5{
+    color: #00B8DB;
+}
+
+.bg-cardcustom6{
+    background: linear-gradient(  135deg , #FAF5FF , #F4EAFF);
+}
+.bg-cardIconcustom6{
+    background: #AD46FF;
+}
+.text-cardListcustom6{
+    color: #AD46FF;
+}
+
+
+
+
+
+
+/*  end Our Services section 2 */
+
+/*    start Technology Stack  section 3    */
+#Technology .carousel-indicators [data-bs-target]{
+     
+    box-sizing: content-box;
+      
+    font-size: 18px;
+    font-weight: 600;
+   color: #4B5563;
+    flex: 0 1 auto;
+    width: auto;
+    height: auto;
+    padding: 0;
+    margin-right: 3px;
+    margin-left: 3px;
+    text-indent: 0;
+    cursor: pointer;
+    background-color: var(--bs-carousel-indicator-active-bg);
+    background-clip: padding-box;
+    border: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 2px solid transparent;
+    opacity: 1;
+    transition: all .6s ease
+    
+}
+#Technology  .tech-icon{
+    color: #4B5563; /* text-gray-600 */
+    transition: color .3s ease;
+}
+#Technology .carousel-indicators button:hover,
+#Technology .carousel-indicators .active{
+    color: var(--primary);
+}
+
+#Technology .carousel-indicators button:hover .tech-icon,
+#Technology .carousel-indicators .active .tech-icon{
+    color: var(--primary);
+}
+#Technology .carousel-indicators [data-bs-target]:hover{
+    border-bottom: solid 2px #C3410C;
+       color: var(--primary);
+
+}
+#Technology .carousel-indicators [data-bs-target]:hover i{
+   
+       color: var(--primary);
+
+}
+#Technology .carousel-indicators .active{
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}
+
+
+
+
+/*    end Technology Stack  section 3    */
+
+
+
+/* start section 4 */
+
+.section4-BtnCarsouel{
+    width: 30px;
+    height: 30px;
+   
+    border-radius: 50%;
+    background-color: #d1d5db;
+    transition: all .3s ease;
+}
+
+.section4-BtnCarsouel:hover,
+.section4-BtnCarsouel.active{
+    width: 50px;
+    background-color: var(--primary);
+}
+#carouselClientIndicators .carousel-indicators [data-bs-target]{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #d1d5db;
+    opacity: .8;
+    border: 0;
+    margin: 0 6px;
+    transition: all .3s ease;
+}
+
+#carouselClientIndicators .carousel-indicators [data-bs-target]:hover{
+    background-color: var(--primary);
+     width: 32px;
+     border:0 ;
+     border-radius: 50px;
+}
+
+#carouselClientIndicators .carousel-indicators .active{
+    background-color: var(--primary);
+    transform: scale(1.2);
+}
+
+
+
+
+.line{
+    width: 500px;
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        rgba(212, 203, 203, 0.692)  20%,
+        rgb(161, 156, 156)  80%,
+        transparent
+    );
+}
+/* end section 4 */
+/* start section 5 */
+.rotate-icon{
+    transition: transform .3s;
+   
+    
+}
+
+button[aria-expanded="true"] .rotate-icon{
+    transform: rotate(180deg);
+}
+/* end section 5 */
+
+/* start section 6  */
+.w-33{
+    width: 33.333%;
+}
+.w-66{
+    width: 66.666%;
+}
+.custom-radio{
+    width: 24px;
+    height: 24px;
+    border: 2px solid #0d6efd;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.custom-radio i{
+    color: white;
+    font-size: 12px;
+    opacity: 0;
+    transition: .3s;
+}
+
+input[type="radio"]:checked + .custom-radio{
+    background-color: #0d6efd;
+}
+
+input[type="radio"]:checked + .custom-radio i{
+    opacity: 1;
+}
+
+.border-top-custom{
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+     
+.section6-btnCheck{
+    flex: 1;
+    padding: 20px;
+    border: 2px solid #E5E7EB;
+    border-radius: 16px;
+    background-color: #fff;
+    color: #212529;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+
+.btn.section6-btnCheck:hover{
+    border: 2px solid rgb(187, 180, 180);
+}
+
+.btn-check:checked + .section6-btnCheck{
+    background: #FEF6F3;
+    border-color: var(--primary);
+    color: var(--primary);
+
+}
+
+.btn-check:checked + .section6-btnCheck:hover{
+    border: 2px solid rgb(187, 180, 180);
+
+
+}
+
+
+
+.color-main-list{
+    background-color: #CA6B3B;
+}
+
+
+
+
+
+/* end  section 6  */
+
+/* start  footer */
+
+.lineBorder{
+margin: 20px 0;
+    width: 100%;
+    height: 1px;
+    background: rgba(128, 128, 128, 0.274) 
+}
+
+
+/* end  footer */
